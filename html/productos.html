@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Productos</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script type="module" src="../js/producto.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Productos</h1>
+        
+        <div class="categories">
+            <button class="category-btn" data-category="frutas">Frutas y Vegetales</button>
+            <button class="category-btn" data-category="panes">Panes y Pastas</button>
+            <button class="category-btn" data-category="lacteos">Leche y Quesos</button>
+            <button class="category-btn" data-category="carnes">Carne y Pescado</button>
+            <button class="category-btn" data-category="cereales">Cereales y Pastas</button>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>
+
+        <div class="buttons">
+            <button class="btn-save">Guardar</button>
+            <button class="btn-show">Mostrar</button>
+            <button class="btn-lists" onclick="window.location.href='listas.html'">Listas</button>
+        </div>
+    </div>
+</body>
+</html>

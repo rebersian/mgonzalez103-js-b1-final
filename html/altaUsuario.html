@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Usuario</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Registro de Usuario</h1>
+        <form id="registroForm">
+            <div class="form-group">
+                <label for="nombre">Nombre *</label>
+                <input type="text" id="nombre" required>
+                <div id="errorNombre" class="error"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="apellidos">Apellidos *</label>
+                <input type="text" id="apellidos" required>
+                <div id="errorApellidos" class="error"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="usuario">Usuario *</label>
+                <input type="text" id="usuario" required>
+                <div id="errorUsuario" class="error"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="contrasenya">Contraseña *</label>
+                <input type="password" id="contrasenya" required>
+                <div id="errorContrasenya" class="error"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="correoElectronico">Correo Electrónico *</label>
+                <input type="correoElectronico" id="correoElectronico" required>
+                <div id="errorcorreoElectronico" class="error"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="telefono">Teléfono *</label>
+                <input type="tel" id="telefono" required>
+                <div id="errorTelefono" class="error"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="direccion">Dirección *</label>
+                <input type="text" id="direccion" required>
+                <div id="errorDireccion" class="error"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="poblacion">Población *</label>
+                <select id="poblacion" required>
+                    <option value="">Seleccionar población...</option>
+                </select>
+                <div id="errorPoblacion" class="error"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="codigoPostal">Código Postal *</label>
+                <input type="text" id="codigoPostal" required>
+                <div id="errorCodigoPostal" class="error"></div>
+            </div>
+
+            <button class="btn-save">Guardar</button>
+        </form>
+    </div>
+
+    <script src="../js/altaUsuario.js"></script>
+</body>
+</html>

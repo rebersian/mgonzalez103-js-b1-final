@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Login</h1>
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="usuario">Usuario</label>
+                <input type="text" id="usuario" name="usuario" required>
+            </div>
+            <div class="form-group">
+                <label for="contrasenya">Contraseña</label>
+                <input type="password" id="contrasenya" name="contrasenya" required>
+            </div>
+
+            <div class="buttons">
+                <button class="btn-show">Aceptar</button>
+                <button class="btn-lists" type="button" onclick="window.location.href='altaUsuario.html'">Nuevo usuario</button>
+           </div>
+        </form>
+    </div>
+    <script src="../js/usuario.js" defer></script>
+</body>
+</html>
